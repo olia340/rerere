@@ -1,0 +1,277 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <title>Энциклопедия необычных фактов</title>
+    <style>
+        /* Определяем CSS-переменные для светлой темы по умолчанию */
+        :root {
+            --bg-color: #f7f7fa;
+            --text-color: #333;
+            --header-bg: #4f8cff;
+            --header-text: white;
+            --nav-bg: #e3eaff;
+            --nav-link-color: #4f8cff;
+            --fact-bg: white;
+            --fact-title-color: #333;
+            --footer-bg: #4f8cff;
+            --footer-text: white;
+        }
+
+        /* Тёмная тема */
+        body.dark-theme {
+            --bg-color: #121212;
+            --text-color: #e0e0e0;
+            --header-bg: #1e40af;
+            --header-text: #f0f0f0;
+            --nav-bg: #1f2937;
+            --nav-link-color: #60a5fa;
+            --fact-bg: #1e293b;
+            --fact-title-color: #93c5fd;
+            --footer-bg: #1e40af;
+            --footer-text: #f0f0f0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        header {
+            background: var(--header-bg);
+            color: var(--header-text);
+            padding: 20px 0;
+            text-align: center;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        nav {
+            background: var(--nav-bg);
+            padding: 10px;
+            text-align: center;
+            transition: background-color 0.3s;
+        }
+
+            nav a {
+                margin: 0 10px;
+                color: var(--nav-link-color);
+                text-decoration: none;
+                font-weight: bold;
+                transition: color 0.3s;
+            }
+
+        main {
+            max-width: 800px;
+            margin: 30px auto;
+            background: var(--fact-bg);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: background-color 0.3s;
+        }
+
+        .fact {
+            margin-bottom: 40px;
+        }
+
+        .fact-title {
+            font-size: 1.3em;
+            color: var(--fact-title-color);
+            margin-bottom: 10px;
+            transition: color 0.3s;
+        }
+
+        .fact-img {
+            max-width: 100%;
+            border-radius: 8px;
+            margin-bottom: 12px;
+        }
+
+        footer {
+            background: var(--footer-bg);
+            color: var(--footer-text);
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 40px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        /* Кнопка переключения темы */
+        #theme-toggle {
+            position: fixed;
+            top: 15px;
+            right: 15px;
+            background: var(--header-bg);
+            color: var(--header-text);
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.3s, color 0.3s;
+            z-index: 1000;
+        }
+    </style>
+</head>
+<body>
+    <button id="theme-toggle">Тёмная тема</button>
+    <header>
+        <h1>Энциклопедия необычных фактов</h1>
+        <p>Узнавай новое каждый день!</p>
+    </header>
+    <nav>
+        <a href="#kosmos1">Космос</a>
+        <a href="#zhivotnye1">Животные</a>
+        <a href="#istoriya1">История</a>
+        <a href="#kosmos2">Космос</a>
+        <a href="#priroda1">Природа</a>
+        <a href="#tehnologii1">Технологии</a>
+        <a href="#psihologiya1">Психология</a>
+        <a href="#arheologiya1">Археология</a>
+    </nav>
+    <main>
+        <section id="kosmos1" class="fact kosmos">
+            <div class="fact-title">Факт дня: Космос</div>
+            <img class="fact-img" src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=80" alt="Космос">
+            <p>Знаете ли вы, что на Юпитере и Сатурне идут дожди из алмазов? Молекулы метана под огромным давлением превращаются в кристаллы алмаза!</p>
+            <div class="rating">
+                <button class="like" title="Нравится">👍</button>
+                <button class="dislike" title="Не нравится">👎</button>
+                <span class="rating-info">Лайков: 0 | Дизлайков: 0</span>
+            </div>
+        </section>
+        <section id="zhivotnye1" class="fact zhivotnye">
+            <div class="fact-title">Факт: Животные</div>
+            <img class="fact-img" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" alt="Осьминог">
+            <p>Осьминоги имеют три сердца и синюю кровь. Два сердца перекачивают кровь через жабры, а третье — по всему телу.</p>
+            <div class="rating">
+                <button class="like" title="Нравится">👍</button>
+                <button class="dislike" title="Не нравится">👎</button>
+                <span class="rating-info">Лайков: 0 | Дизлайков: 0</span>
+            </div>
+        </section>
+        <section id="istoriya1" class="fact istoriya">
+            <div class="fact-title">Факт: История</div>
+            <img class="fact-img" src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=800&q=80" alt="Древний Египет">
+            <p>В Древнем Египте кошек мумифицировали и хоронили вместе с хозяевами, считая их священными животными.</p>
+            <div class="rating">
+                <button class="like" title="Нравится">👍</button>
+                <button class="dislike" title="Не нравится">👎</button>
+                <span class="rating-info">Лайков: 0 | Дизлайков: 0</span>
+            </div>
+        </section>
+
+        <section id="kosmos2" class="fact kosmos">
+            <div class="fact-title">Факт: Космос</div>
+            <img class="fact-img" src="https://images.unsplash.com/photo-1470770903676-69b98201ea1c?auto=format&fit=crop&w=800&q=80" alt="Венера">
+            <p>На Венере день длится дольше, чем год — планета вращается вокруг своей оси очень медленно, а вокруг Солнца — быстрее.</p>
+            <div class="rating">
+                <button class="like" title="Нравится">👍</button>
+                <button class="dislike" title="Не нравится">👎</button>
+                <span class="rating-info">Лайков: 0 | Дизлайков: 0</span>
+            </div>
+        </section>
+
+        <section id="priroda1" class="fact priroda">
+            <div class="fact-title">Факт: Природа</div>
+            <img class="fact-img" src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=80" alt="Бамбук">
+            <p>Бамбук — самое быстрорастущее растение на Земле: некоторые виды могут вырастать до 91 см за сутки!</p>
+            <div class="rating">
+                <button class="like" title="Нравится">👍</button>
+                <button class="dislike" title="Не нравится">👎</button>
+                <span class="rating-info">Лайков: 0 | Дизлайков: 0</span>
+            </div>
+        </section>
+
+        <section id="tehnologii1" class="fact tehnologii">
+            <div class="fact-title">Факт: Технологии</div>
+            <img class="fact-img" src="https://images.unsplash.com/photo-1518773553398-650c184e0bb3?auto=format&fit=crop&w=800&q=80" alt="Старый компьютер">
+            <p>Первый компьютер весил около 30 тонн и занимал целую комнату, а современные смартфоны в тысячи раз мощнее и помещаются в кармане.</p>
+            <div class="rating">
+                <button class="like" title="Нравится">👍</button>
+                <button class="dislike" title="Не нравится">👎</button>
+                <span class="rating-info">Лайков: 0 | Дизлайков: 0</span>
+            </div>
+        </section>
+
+        <section id="psihologiya1" class="fact psihologiya">
+            <div class="fact-title">Факт: Психология</div>
+            <img class="fact-img" src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80" alt="Мозг и психология">
+            <p>Люди чаще всего запоминают начало и конец события, а середина часто забывается — это называется эффектом первичности и новизны.</p>
+            <div class="rating">
+                <button class="like" title="Нравится">👍</button>
+                <button class="dislike" title="Не нравится">👎</button>
+                <span class="rating-info">Лайков: 0 | Дизлайков: 0</span>
+            </div>
+        </section>
+
+        <section id="arheologiya1" class="fact arheologiya">
+            <div class="fact-title">Факт: Археология</div>
+            <img class="fact-img" src="https://images.unsplash.com/photo-1533681701662-3f208e7e1f51?auto=format&fit=crop&w=800&q=80" alt="Пирамида Хеопса">
+            <p>В Египте найдено более 100 пирамид, но самая большая — пирамида Хеопса — до сих пор остаётся одним из чудес света.</p>
+            <div class="rating">
+                <button class="like" title="Нравится">👍</button>
+                <button class="dislike" title="Не нравится">👎</button>
+                <span class="rating-info">Лайков: 0 | Дизлайков: 0</span>
+            </div>
+</main>
+    <footer>
+        &copy; 2025 Энциклопедия необычных фактов | Все права защищены
+    </footer>
+    <script>
+        const toggleBtn = document.getElementById('theme-toggle');
+        const body = document.body;
+
+        // Проверяем, есть ли сохранённая тема в localStorage
+        if (localStorage.getItem('theme') === 'dark') {
+            body.classList.add('dark-theme');
+            toggleBtn.textContent = 'Светлая тема';
+        }
+
+        toggleBtn.addEventListener('click', () => {
+            body.classList.toggle('dark-theme');
+            if (body.classList.contains('dark-theme')) {
+                toggleBtn.textContent = 'Светлая тема';
+                localStorage.setItem('theme', 'dark');
+            } else {
+                toggleBtn.textContent = 'Тёмная тема';
+                localStorage.setItem('theme', 'light');
+            }
+        });
+    </script>
+    <script>
+        // Функция обновления текста рейтинга
+        function updateRatingDisplay(fact, likes, dislikes) {
+            const info = fact.querySelector('.rating-info');
+            info.textContent = `Лайков: ${likes} | Дизлайков: ${dislikes}`;
+        }
+
+        // Инициализация рейтинга для каждого факта
+        document.querySelectorAll('.fact').forEach(fact => {
+            // Начальные значения
+            let likes = 0;
+            let dislikes = 0;
+
+            const likeBtn = fact.querySelector('.like');
+            const dislikeBtn = fact.querySelector('.dislike');
+            const info = fact.querySelector('.rating-info');
+
+            // Обработчик лайка
+            likeBtn.addEventListener('click', () => {
+                likes++;
+                updateRatingDisplay(fact, likes, dislikes);
+            });
+
+            // Обработчик дизлайка
+            dislikeBtn.addEventListener('click', () => {
+                dislikes++;
+                updateRatingDisplay(fact, likes, dislikes);
+            });
+
+            // Изначальный вывод
+            updateRatingDisplay(fact, likes, dislikes);
+        });
+    </script>
+</body>
+</html>
